@@ -1,0 +1,7 @@
+streamlit
+langchain
+langchain-community
+langchain-nvidia-ai-endpoints
+langchain-chroma
+chromadb
+pypdf
